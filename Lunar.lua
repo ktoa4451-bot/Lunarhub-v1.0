@@ -17,6 +17,12 @@ Hub.Scripts = {
             loadstring(game:HttpGet("https://raw.githubusercontent.com/ScriptDLC/ScriptDLC/refs/heads/main/ForsakenDLCHUB"))()
         end
     },
+    ["mm2"] = {
+        name = "🔫mm2",
+        load = function()
+            loadstring(game:HttpGet("https://raw.githubusercontent.com/pruzgar242-rgb/Update/refs/heads/main/out.lua%20(17).txt"))()
+        end
+    },
     ["Rost alpha"] = {
         name = "🌋 Rost alpha", -- Исправлена кавычка
         load = function()
