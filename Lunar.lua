@@ -17,6 +17,12 @@ Hub.Scripts = {
             loadstring(game:HttpGet("https://raw.githubusercontent.com/ScriptDLC/ScriptDLC/refs/heads/main/ForsakenDLCHUB"))()
         end
     },
+        ["Forsaken"] = {
+        name = "🔪 Forsaken",
+        load = function()
+            loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-RINGTA-best-script-for-ink-game-206674"))()
+        end
+    },
     ["mm2"] = {
         name = "🔫mm2",
         load = function()
